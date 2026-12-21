@@ -1,12 +1,14 @@
-![TIDE Community Edition. One photo, a full product story.](docs/hero.webp)
+[![TIDE Community Edition. One photo, a full product story.](docs/hero.webp)](https://manuel-512.github.io/tide-community/)
 
 # TIDE Community Edition
 
-**[简体中文](README.zh-CN.md) · [Download ZIP](https://github.com/manuel-512/tide-community/archive/refs/heads/main.zip) · [Quick start](#run-locally) · [Docker](#docker) · [Optional AI](#optional-ai) · [TIDE Cloud ↗](https://video-studio.qichucloud.cn/?utm_source=github&utm_medium=referral&utm_campaign=ce_launch&utm_content=nav_en) · [MIT](LICENSE)**
+**[Try Playground ↗](https://manuel-512.github.io/tide-community/) · [简体中文](README.zh-CN.md) · [Download ZIP](https://github.com/manuel-512/tide-community/archive/refs/heads/main.zip) · [Quick start](#run-locally) · [Docker](#docker) · [Optional AI](#optional-ai) · [TIDE Cloud ↗](https://video-studio.qichucloud.cn/?utm_source=github&utm_medium=referral&utm_campaign=ce_launch&utm_content=nav_en) · [MIT](LICENSE)**
 
 **One product photo in. Four listing images, a detail page and a six-second clip out.**
 
 Drop in a photo, write two selling points and pick a palette. TIDE carries the same design across your store listing and social video. Try the built-in speaker with no account, API key or npm dependencies.
+
+**[Open the Playground →](https://manuel-512.github.io/tide-community/)** Pick the speaker, camera or perfume bottle, or drop in your own photo. No install or sign-in. Your images stay in your browser.
 
 ![Four layouts made from one photo](docs/shots.webp)
 
@@ -17,6 +19,8 @@ Drop in a photo, write two selling points and pick a palette. TIDE carries the s
 ![TIDE's image-set editor showing an orange speaker, six palettes and four linked layouts](docs/studio-en.webp)
 
 ## Run locally
+
+Download the full community editor for a local asset library, prompt presets and optional model calls. The Playground only keeps the current session. Download your work before leaving.
 
 Use Node.js 22.13+ and a current desktop browser. [Download the ZIP](https://github.com/manuel-512/tide-community/archive/refs/heads/main.zip) and extract it, open a terminal in the folder containing `server.mjs` and run
 

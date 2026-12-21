@@ -1,12 +1,14 @@
-![TIDE 潮汐社区版](docs/hero.webp)
+[![TIDE 潮汐社区版](docs/hero.webp)](https://manuel-512.github.io/tide-community/)
 
 # TIDE 潮汐社区版
 
-**[English](README.md) · [下载 ZIP](https://github.com/manuel-512/tide-community/archive/refs/heads/main.zip) · [本地运行](#本地运行) · [Docker](#docker-启动) · [可选 AI](#可选的-ai-功能) · [TIDE 云端版 ↗](https://video-studio.qichucloud.cn/?utm_source=github&utm_medium=referral&utm_campaign=ce_launch&utm_content=nav_zh) · [MIT](LICENSE)**
+**[在线试做 ↗](https://manuel-512.github.io/tide-community/) · [English](README.md) · [下载 ZIP](https://github.com/manuel-512/tide-community/archive/refs/heads/main.zip) · [本地运行](#本地运行) · [Docker](#docker-启动) · [可选 AI](#可选的-ai-功能) · [TIDE 云端版 ↗](https://video-studio.qichucloud.cn/?utm_source=github&utm_medium=referral&utm_campaign=ce_launch&utm_content=nav_zh) · [MIT](LICENSE)**
 
 **一张商品图，做出四张套图、一张详情长图和一条 6 秒短视频。**
 
 拖入商品图，写两句卖点，再挑一种配色。TIDE 会把同一套设计用在商品主图、详情页和竖屏短视频上。打开自带的音箱示例就能试做，无需账号、密钥或第三方 npm 依赖。
+
+**[打开 Playground，免费做一套商品图 →](https://manuel-512.github.io/tide-community/)**　无需安装或登录。选音箱、相机或香水，也可以换成自己的图片。浏览器在本地完成排版和导出。
 
 ![四张示例成品](docs/shots.webp)
 
@@ -17,6 +19,8 @@
 ![TIDE 中文创作台，左侧为商品设置，右侧为套图预览和导出](docs/studio-zh.webp)
 
 ## 本地运行
+
+想保留本地素材库、管理提示词或使用自己的模型密钥？下载完整社区版。在线 Playground 只保留当前页面的编辑，离开前请下载成品。
 
 准备 Node.js 22.13 或以上版本和新版桌面浏览器。[下载 ZIP](https://github.com/manuel-512/tide-community/archive/refs/heads/main.zip) 并解压，在包含 `server.mjs` 的目录打开终端，运行
 
