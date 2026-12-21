@@ -2,13 +2,15 @@
 
 # TIDE Community Edition
 
-**[简体中文](README.zh-CN.md) · [Download ZIP](https://github.com/manuel-512/tide-community/archive/refs/heads/main.zip) · [Quick start](#run-locally) · [Docker](#docker) · [Optional AI](#optional-ai) · [MIT](LICENSE)**
+**[简体中文](README.zh-CN.md) · [Download ZIP](https://github.com/manuel-512/tide-community/archive/refs/heads/main.zip) · [Quick start](#run-locally) · [Docker](#docker) · [Optional AI](#optional-ai) · [TIDE Cloud ↗](https://video-studio.qichucloud.cn/?utm_source=github&utm_medium=referral&utm_campaign=ce_launch&utm_content=nav_en) · [MIT](LICENSE)**
 
 **One product photo in. Four listing images, a detail page and a six-second clip out.**
 
 Drop in a photo, write two selling points and pick a palette. TIDE carries the same design across your store listing and social video. Try the built-in speaker with no account, API key or npm dependencies.
 
 ![Four layouts made from one photo](docs/shots.webp)
+
+**Want to show your product in different settings?** [See TIDE Cloud examples ↗](https://video-studio.qichucloud.cn/?utm_source=github&utm_medium=referral&utm_campaign=ce_launch&utm_content=readme_en) for AI scenes, hosted assets and publishing workflows. The cloud interface is in Chinese. The community editor works independently.
 
 ### Inside the studio
 
@@ -89,7 +91,7 @@ flowchart LR
 - Saved media uses IndexedDB. Presets and language use local storage. Everything is scoped to this browser profile and origin. Saving an original also preserves its metadata. Export backups before clearing site data. Unsaved edits disappear on reload.
 - Local mode has no analytics, external fonts or online inference. For data boundaries and reporting, read [Security](SECURITY.md).
 
-| Area | Community Edition | Commercial edition |
+| Area | Community Edition | [TIDE Cloud ↗](https://video-studio.qichucloud.cn/?utm_source=github&utm_medium=referral&utm_campaign=ce_launch&utm_content=compare_en) |
 | --- | --- | --- |
 | Creation | Local templates and optional user-funded models | Managed production workflows |
 | Storage | Single browser profile | Hosted workspaces |

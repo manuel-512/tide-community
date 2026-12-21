@@ -2,13 +2,15 @@
 
 # TIDE 潮汐社区版
 
-**[English](README.md) · [下载 ZIP](https://github.com/manuel-512/tide-community/archive/refs/heads/main.zip) · [本地运行](#本地运行) · [Docker](#docker-启动) · [可选 AI](#可选的-ai-功能) · [MIT](LICENSE)**
+**[English](README.md) · [下载 ZIP](https://github.com/manuel-512/tide-community/archive/refs/heads/main.zip) · [本地运行](#本地运行) · [Docker](#docker-启动) · [可选 AI](#可选的-ai-功能) · [TIDE 云端版 ↗](https://video-studio.qichucloud.cn/?utm_source=github&utm_medium=referral&utm_campaign=ce_launch&utm_content=nav_zh) · [MIT](LICENSE)**
 
 **一张商品图，做出四张套图、一张详情长图和一条 6 秒短视频。**
 
 拖入商品图，写两句卖点，再挑一种配色。TIDE 会把同一套设计用在商品主图、详情页和竖屏短视频上。打开自带的音箱示例就能试做，无需账号、密钥或第三方 npm 依赖。
 
 ![四张示例成品](docs/shots.webp)
+
+**想把同一件商品放进不同场景？** [看 TIDE 云端创作示例 ↗](https://video-studio.qichucloud.cn/?utm_source=github&utm_medium=referral&utm_campaign=ce_launch&utm_content=readme_zh)。云端版支持 AI 场景创作、素材管理和授权发布。社区版可独立使用。
 
 ### 创作台实景
 
@@ -87,7 +89,7 @@ flowchart LR
 - 作品保存在 IndexedDB，提示词和语言偏好保存在浏览器本地存储。更换浏览器、访问地址或端口会切换存储空间。保存原图会保留文件元数据。清理网站数据前请下载重要作品。未保存的编辑会在刷新后丢失。
 - 默认本地模式不使用统计服务、远程字体或在线推理。更多说明见[安全说明](SECURITY.md)。
 
-| 范围 | 社区版 | 商业版 |
+| 范围 | 社区版 | [TIDE 云端版 ↗](https://video-studio.qichucloud.cn/?utm_source=github&utm_medium=referral&utm_campaign=ce_launch&utm_content=compare_zh) |
 | --- | --- | --- |
 | 内容制作 | 本地模板，可选自带密钥 | 托管创作流程 |
 | 素材 | 当前浏览器 | 云端工作空间 |
