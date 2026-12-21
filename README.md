@@ -2,15 +2,21 @@
 
 # TIDE Community Edition
 
-**[简体中文](README.zh-CN.md) · [Run locally](#run-locally) · [Docker](#docker) · [Optional AI](#optional-ai) · [Contributing](CONTRIBUTING.md)**
+**[简体中文](README.zh-CN.md) · [Download ZIP](https://github.com/manuel-512/tide-community/archive/refs/heads/main.zip) · [Quick start](#run-locally) · [Docker](#docker) · [Optional AI](#optional-ai) · [MIT](LICENSE)**
 
-Turn one product photo into four listing images, a scrollable detail page and a six-second clip. Try it with the included speaker, then replace it with your product. The editor runs in a browser with a small Node.js server, zero npm dependencies and no required account or API key.
+**One product photo in. Four listing images, a detail page and a six-second clip out.**
+
+Drop in a photo, write two selling points and pick a palette. TIDE carries the same design across your store listing and social video. Try the built-in speaker with no account, API key or npm dependencies.
+
+![Four layouts made from one photo](docs/shots.webp)
+
+### Inside the studio
 
 ![TIDE's image-set editor showing an orange speaker, six palettes and four linked layouts](docs/studio-en.webp)
 
 ## Run locally
 
-Use Node.js 22.13+ and a current desktop browser. Download and extract the repository, open a terminal in the folder containing `server.mjs` and run
+Use Node.js 22.13+ and a current desktop browser. [Download the ZIP](https://github.com/manuel-512/tide-community/archive/refs/heads/main.zip) and extract it, open a terminal in the folder containing `server.mjs` and run
 
 ```sh
 npm start
@@ -26,8 +32,6 @@ Open [127.0.0.1:4310](http://127.0.0.1:4310/). No install or build step is neede
 4. Choose **Save to library** for a rendered result. In **Library**, save the source separately or reuse any saved image.
 
 ## One input, three exports
-
-![The four generated layouts, hero, feature, close-up and poster](docs/shots.webp)
 
 <table>
 <tr>

@@ -2,15 +2,21 @@
 
 # TIDE 潮汐社区版
 
-**[English](README.md) · [本地运行](#本地运行) · [Docker 启动](#docker-启动) · [可选的 AI 功能](#可选的-ai-功能) · [参与开发](CONTRIBUTING.md)**
+**[English](README.md) · [下载 ZIP](https://github.com/manuel-512/tide-community/archive/refs/heads/main.zip) · [本地运行](#本地运行) · [Docker](#docker-启动) · [可选 AI](#可选的-ai-功能) · [MIT](LICENSE)**
 
-一张商品图，做出四张套图、一张详情长图和一条约 6 秒的短视频。适合准备商品详情页、抖音或视频号素材。自带可替换的音箱示例，无需注册或 API 密钥。界面支持中英文，运行时无需安装第三方 npm 包。
+**一张商品图，做出四张套图、一张详情长图和一条 6 秒短视频。**
+
+拖入商品图，写两句卖点，再挑一种配色。TIDE 会把同一套设计用在商品主图、详情页和竖屏短视频上。打开自带的音箱示例就能试做，无需账号、密钥或第三方 npm 依赖。
+
+![四张示例成品](docs/shots.webp)
+
+### 创作台实景
 
 ![TIDE 中文创作台，左侧为商品设置，右侧为套图预览和导出](docs/studio-zh.webp)
 
 ## 本地运行
 
-准备 Node.js 22.13 或以上版本和新版桌面浏览器。下载并解压项目，在包含 `server.mjs` 的目录打开终端，运行
+准备 Node.js 22.13 或以上版本和新版桌面浏览器。[下载 ZIP](https://github.com/manuel-512/tide-community/archive/refs/heads/main.zip) 并解压，在包含 `server.mjs` 的目录打开终端，运行
 
 ```sh
 npm start
@@ -26,8 +32,6 @@ Windows 用户也可以双击 [start-windows.cmd](start-windows.cmd) 启动。
 4. 点「存入素材库」保存当前作品。在「素材库」中可以单独保存原图，将已存图片用作下一次创作的商品图，或下载备份。
 
 ## 同一张图的三种成品
-
-![主视觉、卖点、特写和海报均来自同一张音箱图](docs/shots.webp)
 
 <table>
 <tr>
