@@ -1,0 +1,13 @@
+**
+!server.mjs
+!provider.mjs
+!web/
+web/*
+!web/index.html
+!web/app.js
+!web/studio.js
+!web/library.js
+!web/style.css
+!web/wave.svg
+!web/speaker.webp
+!LICENSE

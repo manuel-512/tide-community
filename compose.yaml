@@ -1,0 +1,11 @@
+services:
+  studio:
+    build: .
+    init: true
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    ports:
+      - "127.0.0.1:4310:4310"
+    environment:
+      TIDE_FAL_KEY: ${TIDE_FAL_KEY:-}

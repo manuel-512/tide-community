@@ -1,0 +1,14 @@
+name: Feature request
+description: Suggest a workflow or layout improvement
+title: "[Idea] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to make?
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: How should this work with the sample product?

@@ -1,0 +1,25 @@
+name: Local studio checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --offline --ignore-scripts
+      - run: npm test
+      - run: npm run audit:repo
+      - run: docker compose config --quiet
+      - name: Smoke test the local-only container
+        run: |
+          trap 'docker compose down' EXIT
+          docker compose up --build --wait --wait-timeout 90
+          curl --fail --silent http://127.0.0.1:4310/api/config | grep -F '"ai":false'
