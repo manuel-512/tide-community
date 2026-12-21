@@ -1,0 +1,56 @@
+name: Publish Playground
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'playground/**'
+      - 'web/studio.js'
+      - 'web/library.js'
+      - 'web/speaker.webp'
+      - 'web/wave.svg'
+      - 'docs/social-preview.jpg'
+      - 'scripts/build-playground.mjs'
+      - '.github/workflows/playground.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tide-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node --check playground/app.js
+      - run: npm test
+      - run: npm run audit:repo
+      - run: node scripts/build-playground.mjs "$RUNNER_TEMP/playground"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/playground
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Publish the static demo
+        id: publish
+        uses: actions/deploy-pages@v4

@@ -52,3 +52,24 @@ ffmpeg -i /path/to/speaker.png -c:v libwebp -quality 94 -map_metadata -1 web/spe
 ```
 
 The supplied art is an original modeled sample. The gallery and motion preview illustrate the local renderer. No external AI service is used to produce these examples.
+
+
+## Static Playground
+
+The demo uses the same Canvas and ZIP modules as the local editor. The Pages job builds a separate directory from an explicit file list. It excludes the Node server, model integration, project history and environment files. Browser edits only last for this page session.
+
+To preview the static build, choose a new directory outside the checkout. For example, from the repository root on a computer with Node and Python installed, run
+
+```sh
+node scripts/build-playground.mjs ../tide-playground-preview
+python -m http.server 4321 --bind 127.0.0.1 --directory ../tide-playground-preview
+```
+
+Open [the preview](http://127.0.0.1:4321/). Switch between the three examples, load an opaque photograph and a transparent cutout, test all export types, and verify that editing does not send network requests. Changes to the listed web assets on main trigger the Pages workflow. Fork owners should configure their own Pages deployment, social image URL and outbound links before publishing.
+
+The additional examples are modeled in [objects.py](../art/objects.py). Replace the output paths with writable locations.
+
+```sh
+blender --background --factory-startup --python-exit-code 1 --python art/objects.py -- camera /path/to/camera.png
+blender --background --factory-startup --python-exit-code 1 --python art/objects.py -- bottle /path/to/bottle.png
+```

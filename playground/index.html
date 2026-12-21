@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta
+      name="description"
+      content="Try TIDE's free local product studio. Turn one image into a product gallery, a detail page and a short clip in your browser."
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta property="og:image" content="https://manuel-512.github.io/tide-community/preview.jpg" />
+    <meta property="og:title" content="TIDE Playground — One photo, a full product story" />
+    <title>TIDE Playground · Product Studio</title>
+    <link rel="icon" href="./wave.svg" />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wordmark">
+        <img src="./wave.svg" alt="" width="32" height="32" />TIDE<span>/</span
+        ><strong>Playground</strong>
+      </div>
+      <div class="links">
+        <button id="lang"><i data-i="globe"></i><span>中文</span></button>
+        <a
+          href="https://github.com/manuel-512/tide-community"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="github"
+          aria-label="GitHub"
+          ><i data-i="github"></i><span>GitHub</span></a
+        >
+        <a class="cloud" data-ref="header" target="_blank" rel="noopener noreferrer"
+          ><i data-i="spark"></i><span data-t="cloud"></span><i data-i="diagonal"></i
+        ></a>
+      </div>
+    </header>
+    <main>
+      <aside id="inspector">
+        <div id="returnSlot">
+          <button id="return" hidden>
+            <canvas id="mini"></canvas><strong></strong><span data-t="back"></span><i data-i="up"></i>
+          </button>
+        </div>
+        <div class="section">
+          <div class="between">
+            <h1 data-t="product"></h1>
+            <button class="link" id="reset"><i data-i="reset"></i><span data-t="reset"></span></button>
+          </div>
+          <div id="samples"></div>
+          <input type="file" hidden id="file" accept="image/jpeg,image/png,image/webp" />
+          <button id="upload"><i data-i="upload"></i><span data-t="upload"></span></button>
+          <label><span data-t="name"></span><input id="name" maxlength="46" autocomplete="off" /></label>
+          <label
+            ><span data-t="tagline"></span><input id="tagline" maxlength="72" autocomplete="off"
+          /></label>
+          <details id="more">
+            <summary><span data-t="more"></span><i data-i="down"></i></summary>
+            <label><span data-t="brand"></span><input id="brand" maxlength="24" /></label>
+            <label><span data-t="detailA"></span><input id="detailA" maxlength="50" /></label>
+            <label><span data-t="detailB"></span><input id="detailB" maxlength="50" /></label>
+          </details>
+        </div>
+        <div class="section">
+          <div class="between">
+            <h2 data-t="palette"></h2>
+            <span id="colorName"></span>
+          </div>
+          <div id="swatches"></div>
+          <div id="shape">
+            <h2 data-t="ratio"></h2>
+            <div id="ratios"></div>
+          </div>
+        </div>
+        <div class="privacy"><i data-i="lock"></i><span data-t="local"></span></div>
+      </aside>
+      <section id="studio">
+        <div id="toolbar">
+          <div class="seg" id="modes"></div>
+          <div id="actions">
+            <button id="change" aria-controls="inspector">
+              <i data-i="tune"></i><span data-t="edit"></span>
+            </button>
+            <button id="zip" class="quiet"><i data-i="pack"></i><span data-t="zip"></span></button>
+            <button id="export" class="primary">
+              <i data-i="download"></i><span id="format"></span>
+            </button>
+          </div>
+        </div>
+        <div id="work">
+          <div id="art">
+            <div class="frame">
+              <canvas id="view" width="1080" height="1080"></canvas>
+              <div class="loading" id="loading">TIDE.</div>
+            </div>
+          </div>
+          <div id="strip"></div>
+          <div id="timeline" hidden>
+            <button id="play"></button>
+            <input type="range" min="0" max="5999" value="0" id="seek" aria-label="Timeline" />
+            <span id="elapsed"></span>
+          </div>
+          <div id="drop" hidden><i data-i="upload"></i><span data-t="drop"></span></div>
+        </div>
+        <footer>
+          <div class="step">
+            <button id="previous"><i data-i="left"></i></button><span id="current"></span
+            ><button id="next"><i data-i="right"></i></button>
+          </div>
+          <span id="dimensions"></span>
+          <button id="full"><i data-i="expand"></i><span data-t="preview"></span></button>
+        </footer>
+      </section>
+    </main>
+    <div id="progress" role="status" hidden><i></i><span></span></div>
+    <dialog id="viewer">
+      <button id="dismiss" aria-label="Close"><i data-i="close"></i></button><canvas id="zoom"></canvas>
+    </dialog>
+    <div class="message" id="toast" role="status" hidden>
+      <div>
+        <i data-i="check"></i><strong id="notice"></strong
+        ><button id="hide" aria-label="Close"><i data-i="close"></i></button>
+      </div>
+      <div id="after">
+        <a target="_blank" rel="noopener noreferrer" href="https://github.com/manuel-512/tide-community"
+          ><i data-i="star"></i>GitHub</a
+        >
+        <a target="_blank" rel="noopener noreferrer" data-ref="export"
+          ><span data-t="scenes"></span><i data-i="diagonal"></i
+        ></a>
+      </div>
+    </div>
+    <noscript>TIDE Playground requires JavaScript. 请启用 JavaScript。</noscript>
+  </body>
+</html>
